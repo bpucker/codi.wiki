@@ -1,1 +1,1 @@
-Welcome to the codi wiki!
+This wiki summarizes a collection of all studies investigating anthocyanin pigmentation differences which is usually a loss of anthocyanin pigmentation due to mutations. We investigated the affected genes to identify 'hot spots' of mutations in the anthocyanin biosynthesis. Please read about additional details in our publication: [Recinos & Pucker, 2024](https://doi.org/10.1101/2023.06.05.543820).
